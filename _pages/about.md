@@ -28,6 +28,11 @@ I am a ***marine microbial ecologist*** focused on microbial diversity, microbio
 
 ---
 # Recent Research Highlights
+* ***Co-authored this review for Trends in Microbiology on how to best integrate AI with coral holobiont systems biology. [Read it here!](https://kwnsfk27.r.eu-west-1.awstrack.me/L0/https:%2F%2Fauthors.elsevier.com%2Fc%2F1oBPs,L~yCya3P/1/010201a22227006b-fa578817-c888-4910-ad10-a3e1a29895f8-000000/Ld_EJfnQfRYIp9WX-00yCpkpBpc=473)***
+
+  <img height="400" alt="image" src="https://github.com/user-attachments/assets/860dce28-8e70-450f-9668-cf403ca2b8be" />
+
+
 * ***The final chapter from my PhD is now published in Microbiome! [Check out the single-cell ecology of coral bleaching here!](https://link.springer.com/article/10.1186/s40168-026-02506-6)***
 
   <img height="600" alt="492415797-33e1cc80-8d85-4a7a-9733-89259de700ff" src="https://github.com/user-attachments/assets/94fff7ee-817f-4eef-af24-9aff80b975e3" />
