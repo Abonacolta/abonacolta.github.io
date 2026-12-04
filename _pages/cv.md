@@ -66,6 +66,10 @@ Fellowships & Grants
 
 Publications
 ======
+- **Bonacolta, A. M.** & Holt, C. C. (2026). The backbone bias: why microbiome research needs more invertebrates. Accepted @ ***ISME Host Microbe***. *Pre-print available upon request.*
+
+- Weiler, B.A., **Bonacolta, A. M.**, Dennison, C. E., Baker, A. C., del Campo, J. (2026). AI-accelerated systems-biology approaches to resolving disease in the coral holobiont. ***Trends in Microbiology***. [https://doi.org/10.1016/j.tim.2026.11.004](https://doi.org/10.1016/j.tim.2026.11.004)
+
 - **Bonacolta, A. M.**, Nicholson, M. D., Hendrick, G. C., Cook, C. A., Smit, N. J., Vermeij, M. J. A., del Campo, J., Sikkel, P. C., Keeling, P. J. (2026). Taxonomy of Blood-Infecting Apicomplexans of Teleost Fish and Gnathiid Isopods: Ichthyocolida ord. nov. and Ichthyocolidae fam. nov., with Descriptions of *Ichthyocola* gen. nov. (*I. angeladaviesae* sp. nov.) and *Pomacentriphila* gen. nov. (*P. dushii* sp. nov.). *Submitted. Pre-print available upon request.*
 
 -	**Bonacolta, A. M.**, Snyder, G. A., Karp, R. F., Yeager, E., Wen, A. D. E., Dennison, C. E., Nonell, J., Traylor-Knowles, N., Baker, A. C., del Campo, J. (2026). Single-cell ecology of coral-algal symbiosis breakdown. ***Microbiome***. [https://doi.org/10.1186/s40168-026-02506-6](https://doi.org/10.1186/s40168-026-02506-6)
