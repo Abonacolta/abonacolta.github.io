@@ -66,7 +66,7 @@ Fellowships & Grants
 
 Publications
 ======
-- **Bonacolta, A. M.** & Holt, C. C. (2026). The backbone bias: why microbiome research needs more invertebrates. Accepted @ ***ISME Host Microbe***. *Pre-print available upon request.*
+- **Bonacolta, A. M.** & Holt, C. C. (2026). The backbone bias: why microbiome research needs more invertebrates. Accepted @ ***ISME Host Microbe***. [https://academic.oup.com/ismehm/advance-article-abstract/doi/10.1093/ismehm/aazag030/9204569](https://academic.oup.com/ismehm/advance-article-abstract/doi/10.1093/ismehm/aazag030/9204569)
 
 - Weiler, B.A., **Bonacolta, A. M.**, Dennison, C. E., Baker, A. C., del Campo, J. (2026). AI-accelerated systems-biology approaches to resolving disease in the coral holobiont. ***Trends in Microbiology***. [https://doi.org/10.1016/j.tim.2026.11.004](https://doi.org/10.1016/j.tim.2026.11.004)
 
