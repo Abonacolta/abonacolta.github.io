@@ -28,6 +28,11 @@ I am a ***marine microbial ecologist*** focused on microbial diversity, microbio
 
 ---
 # Recent Research Highlights
+* ***Microbiome research needs more invertebrates! Dr. Corey Holt and I make this argument in a new comment for the brand new ISME Host Microbe journal. [Check out "The backbone bias: why microbiome research needs more invertebrates" here!](https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag030/9204569)***
+
+  <img width="400" alt="BonacoltaHolt_BackboneBias_ISMEhm_Fig1_resub_page-0001" src="https://github.com/user-attachments/assets/55741a32-3977-4e87-b726-33578bf580cb" />
+
+
 * ***Co-authored this review for Trends in Microbiology on how to best integrate AI with coral holobiont systems biology. [Read it here!](https://kwnsfk27.r.eu-west-1.awstrack.me/L0/https:%2F%2Fauthors.elsevier.com%2Fc%2F1oBPs,L~yCya3P/1/010201a22227006b-fa578817-c888-4910-ad10-a3e1a29895f8-000000/Ld_EJfnQfRYIp9WX-00yCpkpBpc=473)***
 
   <img height="400" alt="image" src="https://github.com/user-attachments/assets/860dce28-8e70-450f-9668-cf403ca2b8be" />
@@ -49,9 +54,4 @@ I am a ***marine microbial ecologist*** focused on microbial diversity, microbio
 
   <img width="800" alt="Screenshot 2026-02-19 at 10 12 55 PM" src="https://github.com/user-attachments/assets/89a2e5de-d64c-47cc-9b1d-bd79b284aa29" />
 
-
-
-* ***Check out [this recent publication in Environmental Microbiome](https://link.springer.com/article/10.1186/s40793-026-00852-4) describing the cryptic chromerid diversity of microbialites!***
-
-  <img width="500" alt="image" src="https://github.com/user-attachments/assets/9795da44-53dc-4913-88e8-4df20a1e6404" />
 
