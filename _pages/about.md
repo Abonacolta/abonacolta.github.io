@@ -6,52 +6,61 @@ redirect_from:
   - /about/
   - /about.html
 ---
-![bafkreicw5obxascv6guqanjfhqpbbc45mvlryj5cb37dgao7drlnjxggqm](https://github.com/user-attachments/assets/607c9d84-3c70-4f3a-8eef-0efc1999de73)
+<img src="https://github.com/user-attachments/assets/607c9d84-3c70-4f3a-8eef-0efc1999de73" alt="Research banner for Anthony M. Bonacolta" />
 
 # About Me
-I am a ***marine microbial ecologist*** focused on microbial diversity, microbiome-driven regulation of host health and disease, and the evolutionary and biological significance of marine protists. My work combines field-sampling with molecular and computational approaches to address fundamental questions about the ecology and evolution of host-microbe interactions.
-
-## Significant Publications
-* [Single-cell ecology of coral-algal symbiosis breakdown](https://link.springer.com/article/10.1186/s40168-026-02506-6) - ***Microbiome***
-* [A new and widespread group of fish apicomplexan parasites](https://www.cell.com/current-biology/fulltext/S0960-9822(24)00597-9?uuid=uuid%3A8bbf1b84-7daf-4b98-9649-76f1305dda1d) - ***Current Biology***
-* [Fireworms are a reservoir and potential vector for coral-infecting apicomplexans](https://academic.oup.com/ismej/article/doi/10.1093/ismejo/wraf078/8119353) - ***The ISME Journal***
-* [Temporal transcriptional rhythms govern coral-symbiont function and microbiome dynamics](https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00024-7) - ***Cell Host & Microbe***
-* [Beyond the Symbiodiniaceae: diversity and role of microeukaryotic coral symbionts](https://link.springer.com/article/10.1007/s00338-023-02352-0) - ***Coral Reefs***
-* [Differential apicomplexan presence predicts thermal stress mortality in the Mediterranean coral Paramuricea clavata](https://enviromicro-journals.onlinelibrary.wiley.com/doi/full/10.1111/1462-2920.16548) - ***Environmental Microbiology***
+I am a **marine microbial ecologist** studying how microbes, especially protists such as apicomplexans, shape the health of corals, fish, and other marine animals. I combine field sampling with molecular and computational approaches to understand the ecology and evolution of host-microbe interactions.
 
 ## Research Themes
-- Microbiomes and their contribution to marine host fitness 💪
-- Host-microbe interactions across diverse marine holobionts 🦠🪸🐠
-- Marine apicomplexan ecology and evolution 🧬🔬
-- Biomedical potential of marine protists⚕️💊
-- Shifting marine symbioses under climate change ☀️
+- **Marine holobionts:** how microbiomes and host-microbe interactions affect host health and disease
+- **Protist ecology and evolution:** the diversity and significance of marine protists, particularly apicomplexans, and their biomedical potential
+- **Symbiosis under climate change:** how marine partnerships shift as oceans change
+
+## Selected Publications
+* [Single-cell ecology of coral-algal symbiosis breakdown](https://link.springer.com/article/10.1186/s40168-026-02506-6). *Microbiome* (2026)  
+  A single-cell view of what happens as the coral-algal partnership breaks down.
+* [Temporal transcriptional rhythms govern coral-symbiont function and microbiome dynamics](https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00024-7). *Cell Host & Microbe* (2026)  
+  How daily timing of gene activity relates to symbiont function and the coral microbiome.
+* [Fireworms are a reservoir and potential vector for coral-infecting apicomplexans](https://academic.oup.com/ismej/article/doi/10.1093/ismejo/wraf078/8119353). *The ISME Journal* (2025)  
+  Points to fireworms as a possible route for spreading coral-infecting parasites.
+* [A new and widespread group of fish apicomplexan parasites](https://www.cell.com/current-biology/fulltext/S0960-9822(24)00597-9). *Current Biology* (2024)  
+  Describes a previously unrecognized group of parasites found widely in fish.
 
 ---
+
 # Recent Research Highlights
-* ***Microbiome research needs more invertebrates! Dr. Corey Holt and I make this argument in a new comment for the brand new ISME Host Microbe journal. [Check out "The backbone bias: why microbiome research needs more invertebrates" here!](https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag030/9204569)***
 
-  <img width="400" alt="BonacoltaHolt_BackboneBias_ISMEhm_Fig1_resub_page-0001" src="https://github.com/user-attachments/assets/55741a32-3977-4e87-b726-33578bf580cb" />
+### AI and coral disease (2026)
+Co-authored a review on using AI and systems biology to study disease across the coral holobiont. [Read it in *Trends in Microbiology*](https://doi.org/10.1016/j.tim.2026.11.004).
 
+<img width="400" src="https://github.com/user-attachments/assets/860dce28-8e70-450f-9668-cf403ca2b8be" alt="Figure from the review on AI and systems biology approaches to coral disease" />
 
-* ***Co-authored this review for Trends in Microbiology on how to best integrate AI with coral holobiont systems biology. [Read it here!](https://kwnsfk27.r.eu-west-1.awstrack.me/L0/https:%2F%2Fauthors.elsevier.com%2Fc%2F1oBPs,L~yCya3P/1/010201a22227006b-fa578817-c888-4910-ad10-a3e1a29895f8-000000/Ld_EJfnQfRYIp9WX-00yCpkpBpc=473)***
+*AI-accelerated approaches to resolving disease in the coral holobiont.*
 
-  <img height="400" alt="image" src="https://github.com/user-attachments/assets/860dce28-8e70-450f-9668-cf403ca2b8be" />
+### Why microbiome research needs invertebrates (2026)
+Dr. Corey Holt and I make the case in a comment for the new journal *ISME Host Microbe*. [Read "The backbone bias"](https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag030/9204569).
 
+<img width="400" src="https://github.com/user-attachments/assets/55741a32-3977-4e87-b726-33578bf580cb" alt="Figure 1 from The backbone bias, on invertebrates in microbiome research" />
 
-* ***The final chapter from my PhD is now published in Microbiome! [Check out the single-cell ecology of coral bleaching here!](https://link.springer.com/article/10.1186/s40168-026-02506-6)***
+*The backbone bias in microbiome research.*
 
-  <img height="600" alt="492415797-33e1cc80-8d85-4a7a-9733-89259de700ff" src="https://github.com/user-attachments/assets/94fff7ee-817f-4eef-af24-9aff80b975e3" />
+### Single-cell ecology of coral bleaching (2026)
+The final chapter of my PhD is now published. [Read it in *Microbiome*](https://link.springer.com/article/10.1186/s40168-026-02506-6).
 
+<img width="400" src="https://github.com/user-attachments/assets/94fff7ee-817f-4eef-af24-9aff80b975e3" alt="Figure from the single-cell study of coral bleaching" />
 
+*Coral-algal symbiosis breakdown at single-cell resolution.*
 
+### Fish gut bacteria and the carbon cycle (2026)
+We provide evidence that symbiotic bacteria in fish guts play an important, overlooked role in the marine carbon cycle. [Read it in *PLOS Biology*](https://doi.org/10.1371/journal.pbio.3003764).
 
-* ***[New Discovery Report article just published in PLOS Biology](https://doi.org/10.1371/journal.pbio.3003764)! Here we provide evidence that symbiotic bacteria within fish guts play an important and overlooked role in the marine carbon cycle!***
+<img width="400" src="https://github.com/user-attachments/assets/c9f9d960-2449-48ff-9820-680e334475db" alt="Figure from the study of fish gut bacteria and the marine carbon cycle" />
 
-  <img height="500" alt="image" src="https://github.com/user-attachments/assets/c9f9d960-2449-48ff-9820-680e334475db" />
+*Fish gut symbionts and marine carbon cycling.*
 
+### Marine apicomplexans review (2026)
+I reviewed marine apicomplexans for SICB's *Integrative and Comparative Biology*. [Read the review](https://academic.oup.com/icb/advance-article-abstract/doi/10.1093/icb/icag006/8471538).
 
-* ***Had a great time writing [this review on marine apicomplexans](https://academic.oup.com/icb/advance-article-abstract/doi/10.1093/icb/icag006/8471538) published in SICB's Integrative and Comparative Biology!***
+<img width="400" src="https://github.com/user-attachments/assets/89a2e5de-d64c-47cc-9b1d-bd79b284aa29" alt="Image from the review of marine apicomplexans" />
 
-  <img width="800" alt="Screenshot 2026-02-19 at 10 12 55 PM" src="https://github.com/user-attachments/assets/89a2e5de-d64c-47cc-9b1d-bd79b284aa29" />
-
-
+*Apicomplexans in marine environments.*
