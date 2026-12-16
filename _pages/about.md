@@ -30,35 +30,37 @@ I am a **marine microbial ecologist** studying how microbes, especially protists
 
 # Recent Research Highlights
 
-### AI and coral disease (2026)
-Co-authored a review on using AI and systems biology to study disease across the coral holobiont. [Read it in *Trends in Microbiology*](https://doi.org/10.1016/j.tim.2026.11.004).
-
-<img width="400" src="https://github.com/user-attachments/assets/860dce28-8e70-450f-9668-cf403ca2b8be" alt="Figure from the review on AI and systems biology approaches to coral disease" />
-
-*AI-accelerated approaches to resolving disease in the coral holobiont.*
-
-### Why microbiome research needs invertebrates (2026)
+### Why microbiome research needs invertebrates (December 2026)
 Dr. Corey Holt and I make the case in a comment for the new journal *ISME Host Microbe*. [Read "The backbone bias"](https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag030/9204569).
 
 <img width="400" src="https://github.com/user-attachments/assets/55741a32-3977-4e87-b726-33578bf580cb" alt="Figure 1 from The backbone bias, on invertebrates in microbiome research" />
 
 *The backbone bias in microbiome research.*
 
-### Single-cell ecology of coral bleaching (2026)
+
+### AI and coral disease (November 2026)
+Co-authored a review on using AI and systems biology to study disease across the coral holobiont. [Read it in *Trends in Microbiology*](https://doi.org/10.1016/j.tim.2026.11.004).
+
+<img width="400" src="https://github.com/user-attachments/assets/860dce28-8e70-450f-9668-cf403ca2b8be" alt="Figure from the review on AI and systems biology approaches to coral disease" />
+
+*AI-accelerated approaches to resolving disease in the coral holobiont.*
+
+
+### Single-cell ecology of coral bleaching (August 2026)
 The final chapter of my PhD is now published. [Read it in *Microbiome*](https://link.springer.com/article/10.1186/s40168-026-02506-6).
 
 <img width="400" src="https://github.com/user-attachments/assets/94fff7ee-817f-4eef-af24-9aff80b975e3" alt="Figure from the single-cell study of coral bleaching" />
 
 *Coral-algal symbiosis breakdown at single-cell resolution.*
 
-### Fish gut bacteria and the carbon cycle (2026)
+### Fish gut bacteria and the carbon cycle (July 2026)
 We provide evidence that symbiotic bacteria in fish guts play an important, overlooked role in the marine carbon cycle. [Read it in *PLOS Biology*](https://doi.org/10.1371/journal.pbio.3003764).
 
 <img width="400" src="https://github.com/user-attachments/assets/c9f9d960-2449-48ff-9820-680e334475db" alt="Figure from the study of fish gut bacteria and the marine carbon cycle" />
 
 *Fish gut symbionts and marine carbon cycling.*
 
-### Marine apicomplexans review (2026)
+### Marine apicomplexans review (January 2026)
 I reviewed marine apicomplexans for SICB's *Integrative and Comparative Biology*. [Read the review](https://academic.oup.com/icb/advance-article-abstract/doi/10.1093/icb/icag006/8471538).
 
 <img width="400" src="https://github.com/user-attachments/assets/89a2e5de-d64c-47cc-9b1d-bd79b284aa29" alt="Image from the review of marine apicomplexans" />
