@@ -14,6 +14,18 @@ As part of the ISOP Communications Committee, I have the opportunity to intervie
 Watch them on ISOP's YouTube Channel by clicking on the photos!
 
 ---
+***ISOP member spotlight Miklós Müller***
+
+[<img width="1000" height="556" alt="Screenshot 2026-12-16 at 4 14 25 PM" src="https://github.com/user-attachments/assets/8c601492-31c7-4caf-81d3-b4682dd1132f" />](https://www.youtube.com/watch?v=z0IEITxCuig)
+
+
+---
+***ISOP member spotlight Elisabeth Hehenberger***
+
+[<img width="997" height="435" alt="Screenshot 2026-12-16 at 4 15 49 PM" src="https://github.com/user-attachments/assets/75c91c9a-2ea0-4d0f-b5bc-ab8a951d3744" />](https://www.youtube.com/watch?v=Rz_qIfOsjus)
+
+
+---
 ***ISOP member spotlight Lilach Sheiner***
 
 [<img width="600" alt="Screenshot 2026-02-19 at 9 28 10 PM" src="https://github.com/user-attachments/assets/0c3c3461-e741-47a2-b621-635983d12447" />](https://www.youtube.com/watch?v=pkqBbtAhhuM&t=3s)
